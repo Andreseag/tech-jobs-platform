@@ -1,0 +1,15 @@
+<h1>Crear compañia</h1>
+
+<%= form_with(model: @company, local: true) do |form| %>
+<div>
+  <%= form.label :name%>
+  <%= form.text_field :name%>
+</div>
+<div>
+  <%= form.label :description%>
+  <%= form.text_field :description%>
+</div>
+<div>
+  <%= form.submit "Crear compañía"%>
+</div>
+<%end%>
